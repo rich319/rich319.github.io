@@ -1,0 +1,4 @@
+- insert:
+    - id: paper-design
+      name: '@local/paper-design'
+      config: {}

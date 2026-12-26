@@ -1,6 +1,6 @@
 One entry in the writing list: month and year, title, excerpt, one tag.
 
-Provide a date as "mon yyyy", a lowercase title, an excerpt of one or two sentences and a single Tag. Rows are separated by a `border-hairline` rule in `rule`. Hover fills the row with `tint` and turns the title `primary`; no arrow slides in. The whole row is the link.
+Provide a date as "Mon YYYY", a title in sentence case, an excerpt of one or two sentences and a single Tag. Rows are separated by a `border-hairline` rule in `rule`. Hover fills the row with `tint` and turns the title `primary`; no arrow slides in. The whole row is the link.
 
 | Do | Don't |
 | --- | --- |

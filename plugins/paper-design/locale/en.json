@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Paper design",
+    "description": "Connects DeepSeek Harness to Paper's remote design MCP server. After enabling, open Plugins → Paper design and choose Connect Paper, then finish signing in in the browser on this computer. The paper server exposes Paper's read/write design tools as mcp__paper__* after sign-in and loads them on demand, so an agent sees the catalog and loads only the tools a task needs. The connection uses https://mcp.paper.design and works with Paper Desktop closed; local Paper MCP is not configured."
+  }
+}

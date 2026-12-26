@@ -1,14 +1,14 @@
 # rich henson design system
 
-Flat, square and lowercase. One blue on an ultra light ground, set in ABC Areal. Nothing is rounded, shadowed, gradient or pill shaped.
+Flat, square and sentence case. One blue on an ultra light ground, set in ABC Areal. Nothing is rounded, shadowed, gradient or pill shaped.
 
 ## Content fundamentals
 
-- Write everything in lowercase: headings, buttons, tags, nav, names, proper nouns. Write "rich henson", "melbourne", "hubspot". Apply `text-transform: lowercase` on `body` as a safety net, but type the copy lowercase in the source.
-- Speak in first person, plain and short. "i build systems." not "Systems builder".
+- Write in normal sentence case: headings, buttons, tags, nav, names and proper nouns. Write "Rich Henson", "Melbourne", "HubSpot". Type the copy in its normal case in the source and do not force a case transform in CSS.
+- Speak in first person, plain and short. "I build systems." not "Systems builder".
 - Numbers keep their digits and symbols: "27.1% open rate".
 - No emoji. No exclamation marks. No em dashes; use a full stop or a comma.
-- Buttons are verbs: "get in touch", "read post", "all posts".
+- Buttons are verbs: "Get in touch", "Read post", "All posts".
 
 ## Visual foundations
 
@@ -28,7 +28,7 @@ No icon set. Use words. For direction, write the word ("read post") or use a pla
 
 ## Assets
 
-Font: `fonts/ABCArealSuperfamilyVariable.woff2`, weight range 400 to 700, with MONO, slnt and DRKM axes. Load it with `@font-face` and keep a `Helvetica Neue, Arial, sans-serif` fallback. No logo: the name is set in `display` as plain lowercase type.
+Font: `fonts/ABCArealSuperfamilyVariable.woff2`, weight range 400 to 700, with MONO, slnt and DRKM axes. Load it with `@font-face` and keep a `Helvetica Neue, Arial, sans-serif` fallback. No logo: the name is set in `display` as plain type.
 
 ## Files
 

@@ -1,6 +1,6 @@
 The site bar: name on the left, three text links on the right.
 
-Provide the site name and up to four lowercase links. The bar is solid `ground` with a `border-strong` underline in `primary`; it does not blur or float. The current page is `primary` with an underline; hover underlines. On phones the links wrap beneath the name.
+Provide the site name and up to four links. The bar is solid `ground` with a `border-strong` underline in `primary`; it does not blur or float. The current page is `primary` with an underline; hover underlines. On phones the links wrap beneath the name.
 
 | Do | Don't |
 | --- | --- |

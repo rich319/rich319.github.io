@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="paper-design-sheet" x1="8" y1="7" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72B5F2"/>
+      <stop offset="1" stop-color="#5066D5"/>
+    </linearGradient>
+    <linearGradient id="paper-design-node" x1="22.6" y1="21.5" x2="31.4" y2="30.3" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A397EB"/>
+      <stop offset="1" stop-color="#6172D9"/>
+    </linearGradient>
+  </defs>
+  <path d="M15.5 5.5H9A2.5 2.5 0 0 0 6.5 8v20A2.5 2.5 0 0 0 9 30.5h10.5a2.5 2.5 0 0 0 2.5-2.5V12.5L15.5 5.5Z" stroke="url(#paper-design-sheet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.5 5.5v7h7" stroke="url(#paper-design-sheet)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.5 17.5h6M10.5 22h4" stroke="#7896E3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M27 21.5c1.1 2.5 1.9 3.3 4.4 4.4-2.5 1.1-3.3 1.9-4.4 4.4-1.1-2.5-1.9-3.3-4.4-4.4 2.5-1.1 3.3-1.9 4.4-4.4Z" fill="url(#paper-design-node)"/>
+</svg>

@@ -11,7 +11,7 @@ Replace the `:root` block and the three font faces at the top of `index.html` wi
   --font-areal: 'ABC Areal', 'Helvetica Neue', Arial, sans-serif;
   --space-3: 16px; --space-4: 24px; --space-5: 40px; --space-6: 64px;
 }
-body { background: var(--ground); color: var(--ink); font-family: var(--font-areal); font-variation-settings: "MONO" 50; text-transform: lowercase; }
+body { background: var(--ground); color: var(--ink); font-family: var(--font-areal); font-variation-settings: "MONO" 50; }
 ```
 
 | current site | becomes |
